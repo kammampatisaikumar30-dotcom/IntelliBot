@@ -1,0 +1,15 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Limiter
+psycopg[binary]
+python-dotenv
+email-validator
+requests
+pypdf
+python-docx
+pytest
+ruff
+waitress
+gunicorn
+redis
